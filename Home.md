@@ -2,4 +2,4 @@ This wiki is the home for OAuth2 Device Flow extension configuration documentati
 
 This wiki has sections of:
 
-* [[Profile Configurations|ProfileConfigurations]]
+* [[Profile Configuration|ProfileConfiguration]]
