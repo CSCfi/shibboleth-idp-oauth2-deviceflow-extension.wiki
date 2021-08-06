@@ -40,3 +40,7 @@ The following example enables this profile for RPs to access it in this server's
 * **userCodeLength** defaults to 6. Default can be set with property _idp.oauth2.deviceflow.userCode.defaultLength_.
 
 * **deviceCodeLifetime** of type Duration. Defaults to PT5S. Default can be set with property _idp.oauth2.deviceflow.deviceCode.defaultLifetime_.
+
+* **encodeConsentInTokens** of type Boolean. Defaults to false. Default can be set with property _idp.oidc.encodeConsentInTokens_.
+
+* **encodedAttributes** is a comma limited list of attribute identifiers. Defaults to none. Can be set with property _idp.oidc.encodedAttributes_.
