@@ -31,7 +31,6 @@ The following example enables this profile for RPs to access it in this server's
 
 * **deviceCodeLifetime** of type Duration. Defaults to PT10M. Default can be set with property _devicegrant.deviceCode.defaultLifetime_.
 
-#Authorize and Token endpoint configuration
-
-* Client authentication defaults to 'OAuth2Client'. Default can be set with property _devicegrant.authn.flows_. 
+# Authorize and Token endpoint configuration
+Authorize and Token endpoints expect clients to be authenticated. The default client authentication flow is 'OAuth2Client'. The list of allowed flows may be set with property _devicegrant.authn.flows_. 
 
