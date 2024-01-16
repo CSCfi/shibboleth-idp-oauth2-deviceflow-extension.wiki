@@ -5,7 +5,7 @@ The **OAUTH2.DeviceGrant** profile configuration bean enables support OAuth2 Dev
 
 ## Activation
 
-The following example enables this profile for RPs to access it in this server's _idp/profile/oauth2/devicegrant/authorize_, _idp/profile/oauth2/devicegrant/authenticate_ and _idp/profile/oauth2/devicegrant/token_ -endpoints. This example must be applied in the _conf/relying-party.xml_.
+The following example enables this profile. The endpoints used server's _idp/profile/oauth2/devicegrant/authorize_, _idp/profile/oauth2/devicegrant/authenticate_ and _idp/profile/oauth2/devicegrant/token_. This example must be applied in the _conf/relying-party.xml_.
 
     <bean id="shibboleth.DefaultRelyingParty" parent="RelyingParty">
         <property name="profileConfigurations">
