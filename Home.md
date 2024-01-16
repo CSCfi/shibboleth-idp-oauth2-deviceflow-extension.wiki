@@ -1,3 +1,6 @@
+# Overview
+The extension provides cabality to run [OAuth 2.0 Device Authorization Grant](https://datatracker.ietf.org/doc/html/rfc8628) flow with Shibboleth IdP. The plugin requires Shibboleth IdP V5+, OIDC OP V4+ and OIDC Common V3+.
+
 # Plugin installation
 ## Trustore
 Truststore needs to be created only once. Download [truststore.asc](https://github.com/GEANT/shib-idp-profile/files/12495054/keys.txt) and set the plugin truststore key as:
