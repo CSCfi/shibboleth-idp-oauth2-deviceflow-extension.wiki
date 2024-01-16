@@ -1,9 +1,9 @@
-### Overview
+# Profile Configuration
 The **OAUTH2.Device** profile configuration bean enables support OAuth2 Device Flow.
 
 **File(s)**: conf/relying-party.xml
 
-### Activation
+## Activation
 
 The following example enables this profile for RPs to access it in this server's _idp/profile/oauth2/devicegrant/authorize_, _idp/profile/oauth2/devicegrant/authenticate_ and _idp/profile/oauth2/devicegrant/token_ -endpoints. This example must be applied in the _conf/relying-party.xml_.
 
@@ -19,7 +19,7 @@ The following example enables this profile for RPs to access it in this server's
 
 
 
-### OAUTH2.Device Configuration
+## OAUTH2.Device Configuration
 
 * **securityConfiguration** defaulting to a bean shibboleth.oidc.DefaultSecurityConfiguration. Default can be set with property _idp.security.oauth2.deviceflow.config_. 
 
@@ -31,5 +31,7 @@ The following example enables this profile for RPs to access it in this server's
 
 * **deviceCodeLifetime** of type Duration. Defaults to PT10M. Default can be set with property _devicegrant.deviceCode.defaultLifetime_.
 
-* **deviceCodeLifetime** of type Duration. Defaults to PT5S. Default can be set with property _idp.oauth2.deviceflow.deviceCode.defaultLifetime_.
+#Authorize and Token endpoint configuration
+
+* Client authentication defaults to 'OAuth2Client'. Default can be set with property _devicegrant.authn.flows_. 
 
