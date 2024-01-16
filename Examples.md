@@ -1,16 +1,16 @@
-## Authorize request & Response
+## Authorize request & response
 
 `curl -H "Content-Type: application/x-www-form-urlencoded" -H "Authorization: Basic WElLMUdYNDI3S1E6UkxZSUxCMlNOWQ==" -X POST "https://example.com/idp/profile/oauth2/devicegrant/authorize" -d "scope=somescope"`
 
 `{"user_code":"2c7785","device_code":"bea82bb44bf1f56d","interval":"5","verification_uri_complete":"https:\/\/example.com\/idp\/profile\/oauth2\/devicegrant\/authenticate?user_code=2c7785","verification_uri":"https:\/\/example.com\/idp\/profile\/oauth2\/devicegrant\/authenticate","expires_in":"600"}`
 
-## Authorize request & Response - User has not authenticated yet.
+## Authorize request & response - User has not authenticated yet.
 
 `curl -H "Content-Type: application/x-www-form-urlencoded" -H "Authorization: Basic WElLMUdYNDI3S1E6UkxZSUxCMlNOWQ==" -X POST "https://example.com/idp/profile/oauth2/devicegrant/token" -d "grant_type=urn:ietf:params:oauth:grant-type:device_code&device_code=bea82bb44bf1f56d"`
 
 `{"error_description":"The authorization request is still pending as the end user hasn't yet completed the user interaction steps","error":"authorization_pending"}`
 
-## Authorize request & Response - User has authenticated.
+## Authorize request & response - User has authenticated.
 
 `curl -H "Content-Type: application/x-www-form-urlencoded" -H "Authorization: Basic WElLMUdYNDI3S1E6UkxZSUxCMlNOWQ==" -X POST "https://example.com/idp/profile/oauth2/devicegrant/token" -d "grant_type=urn:ietf:params:oauth:grant-type:device_code&device_code=bea82bb44bf1f56d"`
 
