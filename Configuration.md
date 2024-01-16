@@ -1,7 +1,7 @@
 # Profile Configuration
-The **OAUTH2.Device** profile configuration bean enables support OAuth2 Device Flow.
+The **OAUTH2.DeviceGrant** profile configuration bean enables support OAuth2 Device Grant flow.
 
-**File(s)**: conf/relying-party.xml
+**File(s)**: conf/relying-party.xml, conf/devicegrant.properties
 
 ## Activation
 
@@ -11,7 +11,7 @@ The following example enables this profile for RPs to access it in this server's
         <property name="profileConfigurations">
             <list>
                 ...
-                <bean parent=""OAUTH2.DeviceGrant" />
+                <bean parent="OAUTH2.DeviceGrant" />
                 ...
             </list>
         </property>
