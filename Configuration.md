@@ -5,13 +5,13 @@ The **OAUTH2.Device** profile configuration bean enables support OAuth2 Device F
 
 ### Activation
 
-The following example enables this profile for RPs to access it in this server's _idp/profile/oauth2/device/authorize_, _idp/profile/oauth2/device/authenticate_ and _idp/profile/oauth2/device/token_ -endpoints. This example must be applied in the _conf/relying-party.xml_.
+The following example enables this profile for RPs to access it in this server's _idp/profile/oauth2/devicegrant/authorize_, _idp/profile/oauth2/devicegrant/authenticate_ and _idp/profile/oauth2/devicegrant/token_ -endpoints. This example must be applied in the _conf/relying-party.xml_.
 
-    <bean id="shibboleth.DefaultRelyingParty" p:responderIdLookupStrategy-ref="profileResponderIdLookupFunction" parent="RelyingParty">
+    <bean id="shibboleth.DefaultRelyingParty" parent="RelyingParty">
         <property name="profileConfigurations">
             <list>
                 ...
-                <bean parent="OAUTH2.Device" />
+                <bean parent=""OAUTH2.DeviceGrant" />
                 ...
             </list>
         </property>
