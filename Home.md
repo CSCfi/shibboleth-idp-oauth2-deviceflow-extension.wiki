@@ -19,4 +19,3 @@ As a result of successful installation following views/configuration files appea
 - `$IDP_HOME/views/oauth2/devicegrant/authenticate-userapproval.vm`- velocity template.
 
 Default language file missing from alpha.1 release is a known issue.
-* [[Profile Configuration|ProfileConfiguration]]
