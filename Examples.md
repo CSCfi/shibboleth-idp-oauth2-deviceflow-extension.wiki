@@ -1,8 +1,10 @@
 ## Authorize request & response
 
-`curl -H "Content-Type: application/x-www-form-urlencoded" -H "Authorization: Basic WElLMUdYNDI3S1E6UkxZSUxCMlNOWQ==" -X POST "https://example.com/idp/profile/oauth2/devicegrant/authorize" -d "scope=somescope"`
+`curl -H "Content-Type: application/x-www-form-urlencoded" -H "Authorization: Basic WElLMUdYNDI3S1E6UkxZSUxCMlNOWQ==" -X POST "https://example.com/idp/profile/oauth2/devicegrant/authorize" -d "scope=somescope&acr_values=https://some-acr.com"`
 
-`{"user_code":"2c7785","device_code":"bea82bb44bf1f56d","interval":"5","verification_uri_complete":"https:\/\/example.com\/idp\/profile\/oauth2\/devicegrant\/authenticate?user_code=2c7785","verification_uri":"https:\/\/example.com\/idp\/profile\/oauth2\/devicegrant\/authenticate","expires_in":"600"}`
+The optional oidc acr_values parameter can be used to instruct on how user should be authenticated. There needs to be Shibboleth authentication flow configured with matching value. 
+
+`{"user_code":"2c7785","device_code":"bea82bb44bf1f56d","interval":5,"verification_uri_complete":"https:\/\/example.com\/idp\/profile\/oauth2\/devicegrant\/authenticate?user_code=2c7785","verification_uri":"https:\/\/example.com\/idp\/profile\/oauth2\/devicegrant\/authenticate","expires_in":600}`
 
 ## Authorize request & response - User has not authenticated yet.
 
