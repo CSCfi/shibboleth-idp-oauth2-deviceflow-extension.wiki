@@ -19,7 +19,7 @@ The following example enables OAUTH2.DeviceGrant profile for relying parties. Th
 
 
 
-## OAUTH2.Device Configuration
+## OAUTH2.DeviceGrant Configuration
 
 * **securityConfiguration** defaulting to a bean shibboleth.oidc.DefaultSecurityConfiguration. Default can be set with property _idp.security.oauth2.deviceflow.config_. 
 
@@ -30,6 +30,8 @@ The following example enables OAUTH2.DeviceGrant profile for relying parties. Th
 * **accessTokenLifetime** of type Duration. Defaults to PT10M. Default can be set with property _devicegrant.accessToken.defaultLifetime_.
 
 * **deviceCodeLifetime** of type Duration. Defaults to PT10M. Default can be set with property _devicegrant.deviceCode.defaultLifetime_.
+
+* **additionalAudiencesForAccessToken** is a list of audiences set to access token. Default is none.
 
 # Authorize and Token endpoint configuration
 Authorize and Token endpoints expect clients to be authenticated. The default client authentication flow is 'OAuth2Client'. The list of allowed flows may be set with property _devicegrant.authn.flows_. 
